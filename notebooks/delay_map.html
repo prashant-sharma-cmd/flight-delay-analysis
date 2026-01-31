@@ -1,0 +1,1159 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_7643d32043b0a5859c1ec76e9072c940 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_7643d32043b0a5859c1ec76e9072c940" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_7643d32043b0a5859c1ec76e9072c940 = L.map(
+                "map_7643d32043b0a5859c1ec76e9072c940",
+                {
+                    center: [38.0, -97.0],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 4,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_2b9c04961982a01ff8dfeb4f03b1a371 = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_2b9c04961982a01ff8dfeb4f03b1a371.addTo(map_7643d32043b0a5859c1ec76e9072c940);
+        
+    
+            var circle_marker_d0b9063c4ac3235c14b999d53b5ee9f2 = L.circleMarker(
+                [40.6925, -74.1687],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.9932, "stroke": true, "weight": 3}
+            ).addTo(map_7643d32043b0a5859c1ec76e9072c940);
+        
+    
+        var popup_1e774dcd7b0ac5d864e41a47bead1041 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_c6a618ba2ae8d36a236650bcc40b3970 = $(`<div id="html_c6a618ba2ae8d36a236650bcc40b3970" style="width: 100.0%; height: 100.0%;">EWR<br>38.5% delayed<br>9966 flights</div>`)[0];
+                popup_1e774dcd7b0ac5d864e41a47bead1041.setContent(html_c6a618ba2ae8d36a236650bcc40b3970);
+            
+        
+
+        circle_marker_d0b9063c4ac3235c14b999d53b5ee9f2.bindPopup(popup_1e774dcd7b0ac5d864e41a47bead1041)
+        ;
+
+        
+    
+    
+            var circle_marker_054907373d46bc707fbc33e80fa49d05 = L.circleMarker(
+                [42.3643, -71.0052],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.92, "stroke": true, "weight": 3}
+            ).addTo(map_7643d32043b0a5859c1ec76e9072c940);
+        
+    
+        var popup_931a055918e70b46d408ea8b501f4fbc = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_b4f18db5dff0d72a452a0bf942faa8fb = $(`<div id="html_b4f18db5dff0d72a452a0bf942faa8fb" style="width: 100.0%; height: 100.0%;">BOS<br>32.1% delayed<br>9600 flights</div>`)[0];
+                popup_931a055918e70b46d408ea8b501f4fbc.setContent(html_b4f18db5dff0d72a452a0bf942faa8fb);
+            
+        
+
+        circle_marker_054907373d46bc707fbc33e80fa49d05.bindPopup(popup_931a055918e70b46d408ea8b501f4fbc)
+        ;
+
+        
+    
+    
+            var circle_marker_43e53a6d5525db10d004dcb8b44bd3e3 = L.circleMarker(
+                [37.6188, -122.375],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7.0838, "stroke": true, "weight": 3}
+            ).addTo(map_7643d32043b0a5859c1ec76e9072c940);
+        
+    
+        var popup_bcda688fc2cb680b82e38f4e595cb40d = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_fc97207c1a3f5c3d5bde31f7b30d4431 = $(`<div id="html_fc97207c1a3f5c3d5bde31f7b30d4431" style="width: 100.0%; height: 100.0%;">SFO<br>28.4% delayed<br>10419 flights</div>`)[0];
+                popup_bcda688fc2cb680b82e38f4e595cb40d.setContent(html_fc97207c1a3f5c3d5bde31f7b30d4431);
+            
+        
+
+        circle_marker_43e53a6d5525db10d004dcb8b44bd3e3.bindPopup(popup_bcda688fc2cb680b82e38f4e595cb40d)
+        ;
+
+        
+    
+    
+            var circle_marker_e05f7c29a817fb7757c4c3dc389c9221 = L.circleMarker(
+                [40.6398, -73.7789],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.5334, "stroke": true, "weight": 3}
+            ).addTo(map_7643d32043b0a5859c1ec76e9072c940);
+        
+    
+        var popup_6abec4c6b26127a4704ab0f5e6c72eb4 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_19eba22d58186f428ee8b9a34796e91b = $(`<div id="html_19eba22d58186f428ee8b9a34796e91b" style="width: 100.0%; height: 100.0%;">JFK<br>27.8% delayed<br>7667 flights</div>`)[0];
+                popup_6abec4c6b26127a4704ab0f5e6c72eb4.setContent(html_19eba22d58186f428ee8b9a34796e91b);
+            
+        
+
+        circle_marker_e05f7c29a817fb7757c4c3dc389c9221.bindPopup(popup_6abec4c6b26127a4704ab0f5e6c72eb4)
+        ;
+
+        
+    
+    
+            var circle_marker_257911df33241662a9c84af46322e439 = L.circleMarker(
+                [37.7213, -122.221],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.6598, "stroke": true, "weight": 3}
+            ).addTo(map_7643d32043b0a5859c1ec76e9072c940);
+        
+    
+        var popup_291d6eee90280190aed4d0c11e527a68 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e6b283c156734cc23ce9395ac6f3ef63 = $(`<div id="html_e6b283c156734cc23ce9395ac6f3ef63" style="width: 100.0%; height: 100.0%;">OAK<br>26.9% delayed<br>3299 flights</div>`)[0];
+                popup_291d6eee90280190aed4d0c11e527a68.setContent(html_e6b283c156734cc23ce9395ac6f3ef63);
+            
+        
+
+        circle_marker_257911df33241662a9c84af46322e439.bindPopup(popup_291d6eee90280190aed4d0c11e527a68)
+        ;
+
+        
+    
+    
+            var circle_marker_ab5dff4bd88e82484e60404d0e045b0f = L.circleMarker(
+                [26.0726, -80.1527],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.313, "stroke": true, "weight": 3}
+            ).addTo(map_7643d32043b0a5859c1ec76e9072c940);
+        
+    
+        var popup_4d7939658128571e230d84c1298b3521 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_31284cb2272f1bfa6236d55d9c648d05 = $(`<div id="html_31284cb2272f1bfa6236d55d9c648d05" style="width: 100.0%; height: 100.0%;">FLL<br>25.2% delayed<br>6565 flights</div>`)[0];
+                popup_4d7939658128571e230d84c1298b3521.setContent(html_31284cb2272f1bfa6236d55d9c648d05);
+            
+        
+
+        circle_marker_ab5dff4bd88e82484e60404d0e045b0f.bindPopup(popup_4d7939658128571e230d84c1298b3521)
+        ;
+
+        
+    
+    
+            var circle_marker_6a91c9a2efc0f34185dac8b0c1ff5007 = L.circleMarker(
+                [38.8521, -77.0377],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.8004, "stroke": true, "weight": 3}
+            ).addTo(map_7643d32043b0a5859c1ec76e9072c940);
+        
+    
+        var popup_75b627c9e80c20e6d631076ff7f47ff3 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_6b586bb4c062edd466f713a2649c1e33 = $(`<div id="html_6b586bb4c062edd466f713a2649c1e33" style="width: 100.0%; height: 100.0%;">DCA<br>23.8% delayed<br>9002 flights</div>`)[0];
+                popup_75b627c9e80c20e6d631076ff7f47ff3.setContent(html_6b586bb4c062edd466f713a2649c1e33);
+            
+        
+
+        circle_marker_6a91c9a2efc0f34185dac8b0c1ff5007.bindPopup(popup_75b627c9e80c20e6d631076ff7f47ff3)
+        ;
+
+        
+    
+    
+            var circle_marker_e51a876e7c35a6f45619cb1db8493685 = L.circleMarker(
+                [28.4294, -81.3089],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.8751999999999995, "stroke": true, "weight": 3}
+            ).addTo(map_7643d32043b0a5859c1ec76e9072c940);
+        
+    
+        var popup_c67c163cc93e4878e8c33c94ab0ff14e = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_cee1da312edea597d0a6ac8d8c44f90b = $(`<div id="html_cee1da312edea597d0a6ac8d8c44f90b" style="width: 100.0%; height: 100.0%;">MCO<br>22.9% delayed<br>9376 flights</div>`)[0];
+                popup_c67c163cc93e4878e8c33c94ab0ff14e.setContent(html_cee1da312edea597d0a6ac8d8c44f90b);
+            
+        
+
+        circle_marker_e51a876e7c35a6f45619cb1db8493685.bindPopup(popup_c67c163cc93e4878e8c33c94ab0ff14e)
+        ;
+
+        
+    
+    
+            var circle_marker_e6931655c9e670a665e08599c38e695b = L.circleMarker(
+                [38.7487, -90.37],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.915, "stroke": true, "weight": 3}
+            ).addTo(map_7643d32043b0a5859c1ec76e9072c940);
+        
+    
+        var popup_e38b6a70947e38befaa4af5b39ef7153 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e6fb75c339c5295bb2ce2097be305b86 = $(`<div id="html_e6fb75c339c5295bb2ce2097be305b86" style="width: 100.0%; height: 100.0%;">STL<br>22.8% delayed<br>4575 flights</div>`)[0];
+                popup_e38b6a70947e38befaa4af5b39ef7153.setContent(html_e6fb75c339c5295bb2ce2097be305b86);
+            
+        
+
+        circle_marker_e6931655c9e670a665e08599c38e695b.bindPopup(popup_e38b6a70947e38befaa4af5b39ef7153)
+        ;
+
+        
+    
+    
+            var circle_marker_d1f51b30dc91dafb521a7cba2521f49d = L.circleMarker(
+                [39.8719, -75.2411],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.9184, "stroke": true, "weight": 3}
+            ).addTo(map_7643d32043b0a5859c1ec76e9072c940);
+        
+    
+        var popup_ef23fe8de714cff643d7b3687c8b935f = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_dffd18ce33b7d9a72c62c4bdb14b3cef = $(`<div id="html_dffd18ce33b7d9a72c62c4bdb14b3cef" style="width: 100.0%; height: 100.0%;">PHL<br>22.7% delayed<br>9592 flights</div>`)[0];
+                popup_ef23fe8de714cff643d7b3687c8b935f.setContent(html_dffd18ce33b7d9a72c62c4bdb14b3cef);
+            
+        
+
+        circle_marker_d1f51b30dc91dafb521a7cba2521f49d.bindPopup(popup_ef23fe8de714cff643d7b3687c8b935f)
+        ;
+
+        
+    
+    
+            var circle_marker_56edd5d33aa56dff45a82b30ff2a674d = L.circleMarker(
+                [47.449, -122.3093],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7.3212, "stroke": true, "weight": 3}
+            ).addTo(map_7643d32043b0a5859c1ec76e9072c940);
+        
+    
+        var popup_65d5bb8b3f5aa74d7bda72ecb9daad5c = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_232618f95d0bd57206f55407b34730e6 = $(`<div id="html_232618f95d0bd57206f55407b34730e6" style="width: 100.0%; height: 100.0%;">SEA<br>22.0% delayed<br>11606 flights</div>`)[0];
+                popup_65d5bb8b3f5aa74d7bda72ecb9daad5c.setContent(html_232618f95d0bd57206f55407b34730e6);
+            
+        
+
+        circle_marker_56edd5d33aa56dff45a82b30ff2a674d.bindPopup(popup_65d5bb8b3f5aa74d7bda72ecb9daad5c)
+        ;
+
+        
+    
+    
+            var circle_marker_335b202ab5055344a1881f95c9f16f8f = L.circleMarker(
+                [39.0488, -84.6678],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.6296, "stroke": true, "weight": 3}
+            ).addTo(map_7643d32043b0a5859c1ec76e9072c940);
+        
+    
+        var popup_683c1d7340ca43b68b158c83856efbf5 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_cfb145771e476421fb6267891cc54e8f = $(`<div id="html_cfb145771e476421fb6267891cc54e8f" style="width: 100.0%; height: 100.0%;">CVG<br>21.8% delayed<br>3148 flights</div>`)[0];
+                popup_683c1d7340ca43b68b158c83856efbf5.setContent(html_cfb145771e476421fb6267891cc54e8f);
+            
+        
+
+        circle_marker_335b202ab5055344a1881f95c9f16f8f.bindPopup(popup_683c1d7340ca43b68b158c83856efbf5)
+        ;
+
+        
+    
+    
+            var circle_marker_d9282f421065d8c56287eeb7c10dcc4b = L.circleMarker(
+                [29.9844, -90.258],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.7028, "stroke": true, "weight": 3}
+            ).addTo(map_7643d32043b0a5859c1ec76e9072c940);
+        
+    
+        var popup_924fef5ccd826caf39400aeb095d8fc1 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e2fc3808cffe701e9e79f74aaad267f3 = $(`<div id="html_e2fc3808cffe701e9e79f74aaad267f3" style="width: 100.0%; height: 100.0%;">MSY<br>21.5% delayed<br>3514 flights</div>`)[0];
+                popup_924fef5ccd826caf39400aeb095d8fc1.setContent(html_e2fc3808cffe701e9e79f74aaad267f3);
+            
+        
+
+        circle_marker_d9282f421065d8c56287eeb7c10dcc4b.bindPopup(popup_924fef5ccd826caf39400aeb095d8fc1)
+        ;
+
+        
+    
+    
+            var circle_marker_50ee09513db6b124d4bba367cf5c267b = L.circleMarker(
+                [35.8776, -78.7875],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.8962, "stroke": true, "weight": 3}
+            ).addTo(map_7643d32043b0a5859c1ec76e9072c940);
+        
+    
+        var popup_238c0a44f79b5033d1dd587d1f56e245 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_5273b68695a7e422e9a478bcef23f79f = $(`<div id="html_5273b68695a7e422e9a478bcef23f79f" style="width: 100.0%; height: 100.0%;">RDU<br>21.3% delayed<br>4481 flights</div>`)[0];
+                popup_238c0a44f79b5033d1dd587d1f56e245.setContent(html_5273b68695a7e422e9a478bcef23f79f);
+            
+        
+
+        circle_marker_50ee09513db6b124d4bba367cf5c267b.bindPopup(popup_238c0a44f79b5033d1dd587d1f56e245)
+        ;
+
+        
+    
+    
+            var circle_marker_df164abc80e210e578af615ccab92e49 = L.circleMarker(
+                [41.9786, -87.9048],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9.965399999999999, "stroke": true, "weight": 3}
+            ).addTo(map_7643d32043b0a5859c1ec76e9072c940);
+        
+    
+        var popup_c830f0aebc069bf28b75fa2c9fa2027a = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_10baf4f69ddd32f11da83594c5878ac0 = $(`<div id="html_10baf4f69ddd32f11da83594c5878ac0" style="width: 100.0%; height: 100.0%;">ORD<br>20.9% delayed<br>24827 flights</div>`)[0];
+                popup_c830f0aebc069bf28b75fa2c9fa2027a.setContent(html_10baf4f69ddd32f11da83594c5878ac0);
+            
+        
+
+        circle_marker_df164abc80e210e578af615ccab92e49.bindPopup(popup_c830f0aebc069bf28b75fa2c9fa2027a)
+        ;
+
+        
+    
+    
+            var circle_marker_cf53ed70ca4637892f3b4123bb50edcc = L.circleMarker(
+                [39.7173, -86.2944],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.663, "stroke": true, "weight": 3}
+            ).addTo(map_7643d32043b0a5859c1ec76e9072c940);
+        
+    
+        var popup_466f055c1136d0e7ee3497f016458de2 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ec9919b3212c0357d271b35d1d42b34b = $(`<div id="html_ec9919b3212c0357d271b35d1d42b34b" style="width: 100.0%; height: 100.0%;">IND<br>20.5% delayed<br>3315 flights</div>`)[0];
+                popup_466f055c1136d0e7ee3497f016458de2.setContent(html_ec9919b3212c0357d271b35d1d42b34b);
+            
+        
+
+        circle_marker_cf53ed70ca4637892f3b4123bb50edcc.bindPopup(popup_466f055c1136d0e7ee3497f016458de2)
+        ;
+
+        
+    
+    
+            var circle_marker_e2ae3ecb5801bed05921f660e47cc0a7 = L.circleMarker(
+                [38.9445, -77.4558],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.1538, "stroke": true, "weight": 3}
+            ).addTo(map_7643d32043b0a5859c1ec76e9072c940);
+        
+    
+        var popup_ed06e661cfdc63fd4588cdf2beb945d8 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a65b433064c24547506988a79e7929e5 = $(`<div id="html_a65b433064c24547506988a79e7929e5" style="width: 100.0%; height: 100.0%;">IAD<br>20.4% delayed<br>5769 flights</div>`)[0];
+                popup_ed06e661cfdc63fd4588cdf2beb945d8.setContent(html_a65b433064c24547506988a79e7929e5);
+            
+        
+
+        circle_marker_e2ae3ecb5801bed05921f660e47cc0a7.bindPopup(popup_ed06e661cfdc63fd4588cdf2beb945d8)
+        ;
+
+        
+    
+    
+            var circle_marker_5ef813b243e56a96523974d1900297f6 = L.circleMarker(
+                [36.0801, -115.1522],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.989, "stroke": true, "weight": 3}
+            ).addTo(map_7643d32043b0a5859c1ec76e9072c940);
+        
+    
+        var popup_ea6f98cb810ee413dc2d25499da1ce8d = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_379ce66b9d9d54c4809d492636612a46 = $(`<div id="html_379ce66b9d9d54c4809d492636612a46" style="width: 100.0%; height: 100.0%;">LAS<br>19.8% delayed<br>9945 flights</div>`)[0];
+                popup_ea6f98cb810ee413dc2d25499da1ce8d.setContent(html_379ce66b9d9d54c4809d492636612a46);
+            
+        
+
+        circle_marker_5ef813b243e56a96523974d1900297f6.bindPopup(popup_ea6f98cb810ee413dc2d25499da1ce8d)
+        ;
+
+        
+    
+    
+            var circle_marker_d2108ba7a366003f3231c8ff050f50db = L.circleMarker(
+                [39.1754, -76.6683],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.3506, "stroke": true, "weight": 3}
+            ).addTo(map_7643d32043b0a5859c1ec76e9072c940);
+        
+    
+        var popup_7737ba62d75bc17742fe65954b052cb4 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_415feffc0cad42e560df3a63347950cb = $(`<div id="html_415feffc0cad42e560df3a63347950cb" style="width: 100.0%; height: 100.0%;">BWI<br>19.7% delayed<br>6753 flights</div>`)[0];
+                popup_7737ba62d75bc17742fe65954b052cb4.setContent(html_415feffc0cad42e560df3a63347950cb);
+            
+        
+
+        circle_marker_d2108ba7a366003f3231c8ff050f50db.bindPopup(popup_7737ba62d75bc17742fe65954b052cb4)
+        ;
+
+        
+    
+    
+            var circle_marker_6a92ee985188c25419c8e9c70c05158c = L.circleMarker(
+                [35.214, -80.9431],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8.1748, "stroke": true, "weight": 3}
+            ).addTo(map_7643d32043b0a5859c1ec76e9072c940);
+        
+    
+        var popup_652a0c7a862a149400b3455f760a4c9f = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_52726e462ba9a56822838c166a489c3b = $(`<div id="html_52726e462ba9a56822838c166a489c3b" style="width: 100.0%; height: 100.0%;">CLT<br>19.7% delayed<br>15874 flights</div>`)[0];
+                popup_652a0c7a862a149400b3455f760a4c9f.setContent(html_52726e462ba9a56822838c166a489c3b);
+            
+        
+
+        circle_marker_6a92ee985188c25419c8e9c70c05158c.bindPopup(popup_652a0c7a862a149400b3455f760a4c9f)
+        ;
+
+        
+    
+    
+            var circle_marker_bf56e2ce0c6c2eb1003e45b0fdeb75fd = L.circleMarker(
+                [32.8968, -97.038],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8.7394, "stroke": true, "weight": 3}
+            ).addTo(map_7643d32043b0a5859c1ec76e9072c940);
+        
+    
+        var popup_176850a5543eb902e9311ffd9a9051d9 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_44da32d74f9431f3f4eeef16f0b87d49 = $(`<div id="html_44da32d74f9431f3f4eeef16f0b87d49" style="width: 100.0%; height: 100.0%;">DFW<br>19.7% delayed<br>18697 flights</div>`)[0];
+                popup_176850a5543eb902e9311ffd9a9051d9.setContent(html_44da32d74f9431f3f4eeef16f0b87d49);
+            
+        
+
+        circle_marker_bf56e2ce0c6c2eb1003e45b0fdeb75fd.bindPopup(popup_176850a5543eb902e9311ffd9a9051d9)
+        ;
+
+        
+    
+    
+            var circle_marker_312b1fd135e020e04c8b2ebf713fc26c = L.circleMarker(
+                [40.4915, -80.2329],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.6436, "stroke": true, "weight": 3}
+            ).addTo(map_7643d32043b0a5859c1ec76e9072c940);
+        
+    
+        var popup_e29b3774102e535bcbb3a14587a16bad = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_d83224f2983c0373187b0da9266529c4 = $(`<div id="html_d83224f2983c0373187b0da9266529c4" style="width: 100.0%; height: 100.0%;">PIT<br>19.3% delayed<br>3218 flights</div>`)[0];
+                popup_e29b3774102e535bcbb3a14587a16bad.setContent(html_d83224f2983c0373187b0da9266529c4);
+            
+        
+
+        circle_marker_312b1fd135e020e04c8b2ebf713fc26c.bindPopup(popup_e29b3774102e535bcbb3a14587a16bad)
+        ;
+
+        
+    
+    
+            var circle_marker_9adad7c9b1007856810a22c56c4f2b6a = L.circleMarker(
+                [44.882, -93.2218],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.9074, "stroke": true, "weight": 3}
+            ).addTo(map_7643d32043b0a5859c1ec76e9072c940);
+        
+    
+        var popup_c5528c8e0ea06c2edcbdd90c6b04d64a = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_656d16d19a3b5a57aa63b86117f7cc6f = $(`<div id="html_656d16d19a3b5a57aa63b86117f7cc6f" style="width: 100.0%; height: 100.0%;">MSP<br>19.3% delayed<br>9537 flights</div>`)[0];
+                popup_c5528c8e0ea06c2edcbdd90c6b04d64a.setContent(html_656d16d19a3b5a57aa63b86117f7cc6f);
+            
+        
+
+        circle_marker_9adad7c9b1007856810a22c56c4f2b6a.bindPopup(popup_c5528c8e0ea06c2edcbdd90c6b04d64a)
+        ;
+
+        
+    
+    
+            var circle_marker_a21617eff2d242c4d73484b653220bb6 = L.circleMarker(
+                [33.9425, -118.4081],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8.013, "stroke": true, "weight": 3}
+            ).addTo(map_7643d32043b0a5859c1ec76e9072c940);
+        
+    
+        var popup_eee0ec1f9fbd2313e72e207d334ca390 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_0ce93d190af2f60a6ac96c3406b5ed6e = $(`<div id="html_0ce93d190af2f60a6ac96c3406b5ed6e" style="width: 100.0%; height: 100.0%;">LAX<br>19.1% delayed<br>15065 flights</div>`)[0];
+                popup_eee0ec1f9fbd2313e72e207d334ca390.setContent(html_0ce93d190af2f60a6ac96c3406b5ed6e);
+            
+        
+
+        circle_marker_a21617eff2d242c4d73484b653220bb6.bindPopup(popup_eee0ec1f9fbd2313e72e207d334ca390)
+        ;
+
+        
+    
+    
+            var circle_marker_7bdb69ddf6e63e7ee4e5bb1e53097adf = L.circleMarker(
+                [41.4075, -81.851],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.6362, "stroke": true, "weight": 3}
+            ).addTo(map_7643d32043b0a5859c1ec76e9072c940);
+        
+    
+        var popup_0a554eb78bc06e8cfa4ec4a1dbb12bbe = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_fd387a0a9648698226a9ce2c902e6fd1 = $(`<div id="html_fd387a0a9648698226a9ce2c902e6fd1" style="width: 100.0%; height: 100.0%;">CLE<br>18.8% delayed<br>3181 flights</div>`)[0];
+                popup_0a554eb78bc06e8cfa4ec4a1dbb12bbe.setContent(html_fd387a0a9648698226a9ce2c902e6fd1);
+            
+        
+
+        circle_marker_7bdb69ddf6e63e7ee4e5bb1e53097adf.bindPopup(popup_0a554eb78bc06e8cfa4ec4a1dbb12bbe)
+        ;
+
+        
+    
+    
+            var circle_marker_f50a83b894b6856805526c2b337aede8 = L.circleMarker(
+                [41.786, -87.7524],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.0106, "stroke": true, "weight": 3}
+            ).addTo(map_7643d32043b0a5859c1ec76e9072c940);
+        
+    
+        var popup_a5bdfaa20783b09ed6420a1bc2e61420 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ebc06a4ded85607ac6f22db3024aad25 = $(`<div id="html_ebc06a4ded85607ac6f22db3024aad25" style="width: 100.0%; height: 100.0%;">MDW<br>18.5% delayed<br>5053 flights</div>`)[0];
+                popup_a5bdfaa20783b09ed6420a1bc2e61420.setContent(html_ebc06a4ded85607ac6f22db3024aad25);
+            
+        
+
+        circle_marker_f50a83b894b6856805526c2b337aede8.bindPopup(popup_a5bdfaa20783b09ed6420a1bc2e61420)
+        ;
+
+        
+    
+    
+            var circle_marker_f55c45187441cdf16e1d54785c5274cc = L.circleMarker(
+                [36.1245, -86.6782],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.0478000000000005, "stroke": true, "weight": 3}
+            ).addTo(map_7643d32043b0a5859c1ec76e9072c940);
+        
+    
+        var popup_2ef74f4e7713c046f2ed9f857362fd70 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_8977a48d1c95b17a8db652ea91eea71e = $(`<div id="html_8977a48d1c95b17a8db652ea91eea71e" style="width: 100.0%; height: 100.0%;">BNA<br>18.2% delayed<br>5239 flights</div>`)[0];
+                popup_2ef74f4e7713c046f2ed9f857362fd70.setContent(html_8977a48d1c95b17a8db652ea91eea71e);
+            
+        
+
+        circle_marker_f55c45187441cdf16e1d54785c5274cc.bindPopup(popup_2ef74f4e7713c046f2ed9f857362fd70)
+        ;
+
+        
+    
+    
+            var circle_marker_d26089eb423bf8b37d782adf32be08c8 = L.circleMarker(
+                [27.9755, -82.5332],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.0440000000000005, "stroke": true, "weight": 3}
+            ).addTo(map_7643d32043b0a5859c1ec76e9072c940);
+        
+    
+        var popup_4f2a949b8d50a1c63874a3096f440acb = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_33918e274ebc10433c08edf76e4b4c10 = $(`<div id="html_33918e274ebc10433c08edf76e4b4c10" style="width: 100.0%; height: 100.0%;">TPA<br>18.2% delayed<br>5220 flights</div>`)[0];
+                popup_4f2a949b8d50a1c63874a3096f440acb.setContent(html_33918e274ebc10433c08edf76e4b4c10);
+            
+        
+
+        circle_marker_d26089eb423bf8b37d782adf32be08c8.bindPopup(popup_4f2a949b8d50a1c63874a3096f440acb)
+        ;
+
+        
+    
+    
+            var circle_marker_9b2fc13b270ac957f82a27311fe332fa = L.circleMarker(
+                [45.5887, -122.5975],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.0302, "stroke": true, "weight": 3}
+            ).addTo(map_7643d32043b0a5859c1ec76e9072c940);
+        
+    
+        var popup_7619a61c9f2d6f8b95bd88ad8f39209d = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_f23047d57959ba0ba2f3def7d22fcbc4 = $(`<div id="html_f23047d57959ba0ba2f3def7d22fcbc4" style="width: 100.0%; height: 100.0%;">PDX<br>18.2% delayed<br>5151 flights</div>`)[0];
+                popup_7619a61c9f2d6f8b95bd88ad8f39209d.setContent(html_f23047d57959ba0ba2f3def7d22fcbc4);
+            
+        
+
+        circle_marker_9b2fc13b270ac957f82a27311fe332fa.bindPopup(popup_7619a61c9f2d6f8b95bd88ad8f39209d)
+        ;
+
+        
+    
+    
+            var circle_marker_39b9954db84c10b1887683738a5b599e = L.circleMarker(
+                [33.4343, -112.0116],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7.2436, "stroke": true, "weight": 3}
+            ).addTo(map_7643d32043b0a5859c1ec76e9072c940);
+        
+    
+        var popup_b5ab9c18e1052cf6e86f4e1565737f94 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ec5b4c8e177ae6b31672752040593eaa = $(`<div id="html_ec5b4c8e177ae6b31672752040593eaa" style="width: 100.0%; height: 100.0%;">PHX<br>18.0% delayed<br>11218 flights</div>`)[0];
+                popup_b5ab9c18e1052cf6e86f4e1565737f94.setContent(html_ec5b4c8e177ae6b31672752040593eaa);
+            
+        
+
+        circle_marker_39b9954db84c10b1887683738a5b599e.bindPopup(popup_b5ab9c18e1052cf6e86f4e1565737f94)
+        ;
+
+        
+    
+    
+            var circle_marker_4201a314bf7b1073ba7261aa090dc228 = L.circleMarker(
+                [26.5362, -81.7552],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.5272, "stroke": true, "weight": 3}
+            ).addTo(map_7643d32043b0a5859c1ec76e9072c940);
+        
+    
+        var popup_85a63db34df0aa2262a789e8c67b47ab = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_b7529f6ca9c26d02297b86f07ae24838 = $(`<div id="html_b7529f6ca9c26d02297b86f07ae24838" style="width: 100.0%; height: 100.0%;">RSW<br>17.9% delayed<br>2636 flights</div>`)[0];
+                popup_85a63db34df0aa2262a789e8c67b47ab.setContent(html_b7529f6ca9c26d02297b86f07ae24838);
+            
+        
+
+        circle_marker_4201a314bf7b1073ba7261aa090dc228.bindPopup(popup_85a63db34df0aa2262a789e8c67b47ab)
+        ;
+
+        
+    
+    
+            var circle_marker_42221e45f18a8d53b367f1f1c57f3e04 = L.circleMarker(
+                [39.9978, -82.8919],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.6446, "stroke": true, "weight": 3}
+            ).addTo(map_7643d32043b0a5859c1ec76e9072c940);
+        
+    
+        var popup_8fe26bf64eac88e6bc67e0de13ce08ab = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_fc38dbd8aab9bdcb1f83d4da5070c92c = $(`<div id="html_fc38dbd8aab9bdcb1f83d4da5070c92c" style="width: 100.0%; height: 100.0%;">CMH<br>17.8% delayed<br>3223 flights</div>`)[0];
+                popup_8fe26bf64eac88e6bc67e0de13ce08ab.setContent(html_fc38dbd8aab9bdcb1f83d4da5070c92c);
+            
+        
+
+        circle_marker_42221e45f18a8d53b367f1f1c57f3e04.bindPopup(popup_8fe26bf64eac88e6bc67e0de13ce08ab)
+        ;
+
+        
+    
+    
+            var circle_marker_483353aeba2107c9db63861e2e08ed63 = L.circleMarker(
+                [25.7932, -80.2906],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.1764, "stroke": true, "weight": 3}
+            ).addTo(map_7643d32043b0a5859c1ec76e9072c940);
+        
+    
+        var popup_284acbef6c4d74d24cf53487b12ae37d = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_19c0f69d6f529510e54c1d41bd13687c = $(`<div id="html_19c0f69d6f529510e54c1d41bd13687c" style="width: 100.0%; height: 100.0%;">MIA<br>17.7% delayed<br>5882 flights</div>`)[0];
+                popup_284acbef6c4d74d24cf53487b12ae37d.setContent(html_19c0f69d6f529510e54c1d41bd13687c);
+            
+        
+
+        circle_marker_483353aeba2107c9db63861e2e08ed63.bindPopup(popup_284acbef6c4d74d24cf53487b12ae37d)
+        ;
+
+        
+    
+    
+            var circle_marker_aaf15bc83729db2d4405e395f696ea98 = L.circleMarker(
+                [39.8617, -104.6732],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8.468399999999999, "stroke": true, "weight": 3}
+            ).addTo(map_7643d32043b0a5859c1ec76e9072c940);
+        
+    
+        var popup_419056fb562c19c7f5c11d63d0ad0d70 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_1397991cc6d5385e2815fd9fce871719 = $(`<div id="html_1397991cc6d5385e2815fd9fce871719" style="width: 100.0%; height: 100.0%;">DEN<br>17.6% delayed<br>17342 flights</div>`)[0];
+                popup_419056fb562c19c7f5c11d63d0ad0d70.setContent(html_1397991cc6d5385e2815fd9fce871719);
+            
+        
+
+        circle_marker_aaf15bc83729db2d4405e395f696ea98.bindPopup(popup_419056fb562c19c7f5c11d63d0ad0d70)
+        ;
+
+        
+    
+    
+            var circle_marker_7455a48e2aba5f675bcc44544593a42d = L.circleMarker(
+                [30.4941, -81.6879],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.419, "stroke": true, "weight": 3}
+            ).addTo(map_7643d32043b0a5859c1ec76e9072c940);
+        
+    
+        var popup_e85b0f29d38e0d44bcf565c28637f61b = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_06d4d9bd4315cef2d01e6a76af3d1709 = $(`<div id="html_06d4d9bd4315cef2d01e6a76af3d1709" style="width: 100.0%; height: 100.0%;">JAX<br>17.5% delayed<br>2095 flights</div>`)[0];
+                popup_e85b0f29d38e0d44bcf565c28637f61b.setContent(html_06d4d9bd4315cef2d01e6a76af3d1709);
+            
+        
+
+        circle_marker_7455a48e2aba5f675bcc44544593a42d.bindPopup(popup_e85b0f29d38e0d44bcf565c28637f61b)
+        ;
+
+        
+    
+    
+            var circle_marker_eb5db5096b6790eea8296a003b280bc4 = L.circleMarker(
+                [38.6954, -121.5908],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.7134, "stroke": true, "weight": 3}
+            ).addTo(map_7643d32043b0a5859c1ec76e9072c940);
+        
+    
+        var popup_5900541added8c2d67d2b82352e79cd1 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_343d9826e58d64202d6716b4fd66581e = $(`<div id="html_343d9826e58d64202d6716b4fd66581e" style="width: 100.0%; height: 100.0%;">SMF<br>17.4% delayed<br>3567 flights</div>`)[0];
+                popup_5900541added8c2d67d2b82352e79cd1.setContent(html_343d9826e58d64202d6716b4fd66581e);
+            
+        
+
+        circle_marker_eb5db5096b6790eea8296a003b280bc4.bindPopup(popup_5900541added8c2d67d2b82352e79cd1)
+        ;
+
+        
+    
+    
+            var circle_marker_dc1aa52346087d6013a29f79394fd149 = L.circleMarker(
+                [42.9472, -87.8969],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.4354, "stroke": true, "weight": 3}
+            ).addTo(map_7643d32043b0a5859c1ec76e9072c940);
+        
+    
+        var popup_7bb896c9da89d8ac3d060cce672eedbf = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_7b30657e75c2f5cda3f1f74972fc940b = $(`<div id="html_7b30657e75c2f5cda3f1f74972fc940b" style="width: 100.0%; height: 100.0%;">MKE<br>17.2% delayed<br>2177 flights</div>`)[0];
+                popup_7bb896c9da89d8ac3d060cce672eedbf.setContent(html_7b30657e75c2f5cda3f1f74972fc940b);
+            
+        
+
+        circle_marker_dc1aa52346087d6013a29f79394fd149.bindPopup(popup_7bb896c9da89d8ac3d060cce672eedbf)
+        ;
+
+        
+    
+    
+            var circle_marker_7be9f3213525de0b093bae0dcaf0a957 = L.circleMarker(
+                [33.6757, -117.8682],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.545, "stroke": true, "weight": 3}
+            ).addTo(map_7643d32043b0a5859c1ec76e9072c940);
+        
+    
+        var popup_c886826c2167ed660a1a2f5e24cddd0f = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_aa85ca949df38d3c852cd3ba3b8a97c0 = $(`<div id="html_aa85ca949df38d3c852cd3ba3b8a97c0" style="width: 100.0%; height: 100.0%;">SNA<br>17.0% delayed<br>2725 flights</div>`)[0];
+                popup_c886826c2167ed660a1a2f5e24cddd0f.setContent(html_aa85ca949df38d3c852cd3ba3b8a97c0);
+            
+        
+
+        circle_marker_7be9f3213525de0b093bae0dcaf0a957.bindPopup(popup_c886826c2167ed660a1a2f5e24cddd0f)
+        ;
+
+        
+    
+    
+            var circle_marker_e9f652614384f626093c589f8c4ed540 = L.circleMarker(
+                [37.3626, -121.929],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.8546, "stroke": true, "weight": 3}
+            ).addTo(map_7643d32043b0a5859c1ec76e9072c940);
+        
+    
+        var popup_c0d61a6442af55ab08b925aa03b9c682 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_86b8a35e0cca7f9d3e589739fbe03236 = $(`<div id="html_86b8a35e0cca7f9d3e589739fbe03236" style="width: 100.0%; height: 100.0%;">SJC<br>16.5% delayed<br>4273 flights</div>`)[0];
+                popup_c0d61a6442af55ab08b925aa03b9c682.setContent(html_86b8a35e0cca7f9d3e589739fbe03236);
+            
+        
+
+        circle_marker_e9f652614384f626093c589f8c4ed540.bindPopup(popup_c0d61a6442af55ab08b925aa03b9c682)
+        ;
+
+        
+    
+    
+            var circle_marker_6eb150e8f1eaf0b691eb49ea0bde8220 = L.circleMarker(
+                [32.7336, -117.1897],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.188, "stroke": true, "weight": 3}
+            ).addTo(map_7643d32043b0a5859c1ec76e9072c940);
+        
+    
+        var popup_ab82b45cb2e67f5dc1cd73cd012462a0 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_f608597a37c96e2d7d970c33d9ad8cfb = $(`<div id="html_f608597a37c96e2d7d970c33d9ad8cfb" style="width: 100.0%; height: 100.0%;">SAN<br>16.2% delayed<br>5940 flights</div>`)[0];
+                popup_ab82b45cb2e67f5dc1cd73cd012462a0.setContent(html_f608597a37c96e2d7d970c33d9ad8cfb);
+            
+        
+
+        circle_marker_6eb150e8f1eaf0b691eb49ea0bde8220.bindPopup(popup_ab82b45cb2e67f5dc1cd73cd012462a0)
+        ;
+
+        
+    
+    
+            var circle_marker_3c936a902f7f33cb969b5a14a21524f1 = L.circleMarker(
+                [40.7884, -111.9778],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.4702, "stroke": true, "weight": 3}
+            ).addTo(map_7643d32043b0a5859c1ec76e9072c940);
+        
+    
+        var popup_30144bfc403bc5dd4896267e2f83e177 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_c70de4c9eb357dd1bc60490bde0616fb = $(`<div id="html_c70de4c9eb357dd1bc60490bde0616fb" style="width: 100.0%; height: 100.0%;">SLC<br>15.7% delayed<br>7351 flights</div>`)[0];
+                popup_30144bfc403bc5dd4896267e2f83e177.setContent(html_c70de4c9eb357dd1bc60490bde0616fb);
+            
+        
+
+        circle_marker_3c936a902f7f33cb969b5a14a21524f1.bindPopup(popup_30144bfc403bc5dd4896267e2f83e177)
+        ;
+
+        
+    
+    
+            var circle_marker_f1b41549cb8111423d3a58800b84a65c = L.circleMarker(
+                [42.2124, -83.3534],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7.1776, "stroke": true, "weight": 3}
+            ).addTo(map_7643d32043b0a5859c1ec76e9072c940);
+        
+    
+        var popup_8860d31c42a57cf653afab9c7697db58 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_255b628fbb69d8612c91a4fac5e4d3a4 = $(`<div id="html_255b628fbb69d8612c91a4fac5e4d3a4" style="width: 100.0%; height: 100.0%;">DTW<br>15.6% delayed<br>10888 flights</div>`)[0];
+                popup_8860d31c42a57cf653afab9c7697db58.setContent(html_255b628fbb69d8612c91a4fac5e4d3a4);
+            
+        
+
+        circle_marker_f1b41549cb8111423d3a58800b84a65c.bindPopup(popup_8860d31c42a57cf653afab9c7697db58)
+        ;
+
+        
+    
+    
+            var circle_marker_47e7723feaa11b8efe3d66b860a58fdf = L.circleMarker(
+                [30.1945, -97.6699],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.8194, "stroke": true, "weight": 3}
+            ).addTo(map_7643d32043b0a5859c1ec76e9072c940);
+        
+    
+        var popup_4307872e6ea1b6d0b38df97b7b6a1f66 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_cd9a1ceb03376fcbade84d71a9e3a760 = $(`<div id="html_cd9a1ceb03376fcbade84d71a9e3a760" style="width: 100.0%; height: 100.0%;">AUS<br>15.5% delayed<br>4097 flights</div>`)[0];
+                popup_4307872e6ea1b6d0b38df97b7b6a1f66.setContent(html_cd9a1ceb03376fcbade84d71a9e3a760);
+            
+        
+
+        circle_marker_47e7723feaa11b8efe3d66b860a58fdf.bindPopup(popup_4307872e6ea1b6d0b38df97b7b6a1f66)
+        ;
+
+        
+    
+    
+            var circle_marker_5b1cfa7e1e7c1ddc4d2035d1403d7b99 = L.circleMarker(
+                [33.6367, -84.4281],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9.789, "stroke": true, "weight": 3}
+            ).addTo(map_7643d32043b0a5859c1ec76e9072c940);
+        
+    
+        var popup_2abe852d69e993e5cec59e602f8b6162 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_13056a78bd0f1c88ef713cc4503017dc = $(`<div id="html_13056a78bd0f1c88ef713cc4503017dc" style="width: 100.0%; height: 100.0%;">ATL<br>14.1% delayed<br>23945 flights</div>`)[0];
+                popup_2abe852d69e993e5cec59e602f8b6162.setContent(html_13056a78bd0f1c88ef713cc4503017dc);
+            
+        
+
+        circle_marker_5b1cfa7e1e7c1ddc4d2035d1403d7b99.bindPopup(popup_2abe852d69e993e5cec59e602f8b6162)
+        ;
+
+        
+    
+    
+            var circle_marker_dd3284e032ffa0cd64e3633e608db53a = L.circleMarker(
+                [29.5337, -98.4698],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.5120000000000005, "stroke": true, "weight": 3}
+            ).addTo(map_7643d32043b0a5859c1ec76e9072c940);
+        
+    
+        var popup_73780d27f7aa8edf431313558d2ca4f2 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_c16b169d9ceb16c86af6b320d21ae2dc = $(`<div id="html_c16b169d9ceb16c86af6b320d21ae2dc" style="width: 100.0%; height: 100.0%;">SAT<br>12.9% delayed<br>2560 flights</div>`)[0];
+                popup_73780d27f7aa8edf431313558d2ca4f2.setContent(html_c16b169d9ceb16c86af6b320d21ae2dc);
+            
+        
+
+        circle_marker_dd3284e032ffa0cd64e3633e608db53a.bindPopup(popup_73780d27f7aa8edf431313558d2ca4f2)
+        ;
+
+        
+    
+    
+            var circle_marker_7de31389357c4a715c95f38c929484fe = L.circleMarker(
+                [21.3187, -157.9218],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.7298, "stroke": true, "weight": 3}
+            ).addTo(map_7643d32043b0a5859c1ec76e9072c940);
+        
+    
+        var popup_b115be3a5f5575f58ea96da66027e8cd = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_287f3c6604638261e01699928c66222d = $(`<div id="html_287f3c6604638261e01699928c66222d" style="width: 100.0%; height: 100.0%;">HNL<br>9.5% delayed<br>3649 flights</div>`)[0];
+                popup_b115be3a5f5575f58ea96da66027e8cd.setContent(html_287f3c6604638261e01699928c66222d);
+            
+        
+
+        circle_marker_7de31389357c4a715c95f38c929484fe.bindPopup(popup_b115be3a5f5575f58ea96da66027e8cd)
+        ;
+
+        
+    
+</script>
+</html>
